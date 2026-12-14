@@ -127,7 +127,7 @@
     <article>
       <h1>Privacy Policy for Imperial Assault Campaign Log</h1>
       <p class="updated">
-        <strong>Last updated:</strong> December 10, 2026
+        <strong>Last updated:</strong> December 14, 2026
       </p>
 
       <p>
@@ -147,7 +147,9 @@
         find crashes and to configure features. These services receive usage and
         technical information, never the contents of your campaign. The website offers
         optional analytics through Cloudflare and Google Analytics. The analytics notice
-        links to this policy before you choose whether to allow analytics.
+        links to this policy before you choose whether to allow analytics. The website also
+        uses Firebase Remote Config to configure features, for every visitor and whether or
+        not analytics is allowed.
       </p>
 
       <h2>2. Information stored on your device</h2>
@@ -167,7 +169,9 @@
       <p>
         This information is stored locally on your device. In the Android app it is
         stored in the app's private storage. In the web version it is stored in your
-        browser's local storage. The contents of your campaign are not sent to the developer,
+        browser's local storage. The Firebase library on the website also keeps a Firebase
+        installation identifier and the downloaded settings in your browser's IndexedDB
+        storage. The contents of your campaign are not sent to the developer,
         to Firebase or to other third parties. Analytics may receive catalog numbers of the
         official game content you use, as described in section 4.
       </p>
@@ -319,6 +323,15 @@
         campaign.
       </p>
 
+      <p>
+        The website uses Firebase Remote Config too, to turn features on or off and to
+        roll them out gradually. It does this when the site opens, before and regardless of
+        your analytics choice, and it does not record your activity. Google receives the
+        Firebase installation identifier created in your browser, the identifier of the web
+        app, the library version, your language and, as with any web request, your IP
+        address and browser details.
+      </p>
+
       <h2>7. Firebase, Google and Cloudflare</h2>
 
       <p>
@@ -361,7 +374,7 @@
         technical information such as your IP address when your browser makes a request,
         according to its privacy practices. The analytics database does not store IP addresses,
         request headers, or query strings. Access to that database is limited to authorized
-        operators. The web version has no crash reporting or Remote Config.
+        operators. The web version has no crash reporting.
       </p>
 
       <h2>8. How information is used and shared</h2>
@@ -409,7 +422,8 @@
       <p>Campaign information remains on your device until you:</p>
       <ul>
         <li>delete the campaign or its records in the app;</li>
-        <li>clear the app's data in Android settings or your browser's site data; or</li>
+        <li>clear the app's data in Android settings or your browser's site data, which also
+          removes the website's Firebase installation identifier and downloaded settings; or</li>
         <li>uninstall the Android app, after which Android removes its local data.</li>
       </ul>
 
